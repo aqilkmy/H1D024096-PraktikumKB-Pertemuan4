@@ -6,7 +6,7 @@ Proyek ini adalah aplikasi sistem pakar berbasis Python dengan antarmuka GUI unt
 Aplikasi menggunakan basis pengetahuan berbentuk dictionary dan mesin inferensi sederhana berbasis kecocokan gejala.
 
 ## File Utama
-- TugasPert5.py
+- TugasPert4.py
 
 ## Fitur Utama
 - Antarmuka GUI yang sudah di styling menggunakan Tkinter.
